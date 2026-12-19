@@ -1,17 +1,134 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>权可莹 | 海外短剧编剧 · AI 编导与内容策略</title>
-<meta name="description" content="权可莹的短剧作品集。看《假情深陷》的改稿判断，在闻笛的编剧室试改一场戏，了解海外短剧主笔项目、人物资产和成片质检。">
+<meta name="description" content="权可莹的短剧作品集。看《假情深陷》的主笔改稿和 26 集资产表取舍。在线试用五色批戏、逐集选本、资产拆解和审片工具，带走 9 份短剧制作技能卡。">
 <link rel="stylesheet" href="assets/signal.css">
+<link rel="stylesheet" href="assets/field.css">
 <body>
-<header><a class="logo" href="#">K<span>Q</span> <small>KEYING QUAN</small></a><nav><a href="#room">编剧室</a><a href="#edit">改稿</a><a href="#art">资产</a><a href="#lab">流程</a><a class="gh" href="https://github.com/keyingQuan/hello-world">GitHub ↗</a></nav></header>
+<header><a class="logo" href="#">K<span>Q</span> <small>KEYING QUAN</small></a><nav><a class="hot" href="#skills">实作技能</a><a href="#room">编剧室</a><a href="#edit">主笔作品</a><a href="#lab">流程</a><a class="gh" href="https://github.com/keyingQuan/hello-world">GitHub ↗</a></nav></header>
 <main>
 <div class="opening">
 <div class="screen"><video id="lead" playsinline muted loop preload="none" poster="assets/cup.webp" src="assets/reel.mp4"></video></div>
 <div class="mast"><small><i></i>　SHORT DRAMA　/　DIRECTOR’S CUT</small><h1>权可莹</h1><div class="roles">海外短剧编剧　<span>×</span>　AI 编导</div>
-<div class="heroBtns"><button data-watch="assets/reel.mp4" data-title="权可莹　/　作品预告">▶　播放作品预告　00:16</button><a href="#room">试用编剧室 ↓</a></div></div>
+<div class="heroBtns"><a class="run-skills" href="#skills">试用我的技能　↓</a><button data-watch="assets/reel.mp4" data-title="权可莹　/　作品预告">▶　预告 00:16</button><a href="#room">进编剧室 ↘</a></div></div>
 <div class="cue"><button id="pause" aria-label="暂停预告">Ⅱ</button><div><b id="current">假情深陷</b><div id="credit">主笔改稿　/　分镜重绘</div></div></div>
 <div class="track"></div></div>
+<section id="skills" aria-labelledby="sk-heading">
+<div class="sk-top"><div><small>FIELD NOTES　 /　 实作与工具</small><h2 id="sk-heading">我的短剧工具箱<span>.</span></h2></div><div class="sk-catalog"><button type="button" data-kit="index">查看 9 份技能卡　↗</button></div></div>
+<div class="sk-tabs" role="group" aria-label="选择工作实作">
+<a href="#p0" id="p0" data-tool="p0"><s>01</s>防穿帮清单</a>
+<a href="#acting" id="acting" data-tool="acting"><s>02</s>五色批戏</a>
+<a href="#picks" id="picks" data-tool="picks"><s>03</s>逐集选本</a>
+<a href="#breakdown" id="breakdown" data-tool="breakdown"><s>04</s>一键拆资产</a>
+<a href="#casting" id="casting" data-tool="casting"><s>05</s>人物定妆</a>
+<a href="#review" id="review" data-tool="review"><s>06</s>按秒审片</a>
+</div>
+<div class="sk-stage">
+<div class="sk-panel" data-panel="p0">
+ <div class="sk-visual p0data">
+ <div class="sk-eyebrow"><b>26 集　/　资产表实录</b><small>两版行数 · 脱敏</small></div>
+ <div class="countbig">119 <span>→</span> <b>62</b></div>
+ <div class="sk-micro">全部条目 <span>→</span> 优先防穿帮的条目（P0）</div>
+ <div class="bars" role="img" aria-label="同一项目两版表。人物造型77条与42条，场景13条与9条，道具29条与11条。">
+ <div><b>人物造型</b><div style="--u:100%;--v:54.55%"></div><code>77 → <b>42</b></code></div>
+ <div><b>场景</b><div style="--u:16.88%;--v:11.69%"></div><code>13 → <b>09</b></code></div>
+ <div><b>道具</b><div style="--u:37.66%;--v:14.29%"></div><code>29 → <b>11</b></code></div>
+ </div>
+ <div class="sk-fine">同一项目，按两版表各自的分类统计。造型包含主角和配角。</div>
+ </div>
+ <div class="sk-case">
+ <div class="sk-eyebrow"><b>我的判断　/　跨集接戏</b></div>
+ <h3>第 1 集，为什么要先看第 8 集？</h3>
+ <p>我要求逐集标造型。第 1 集的开场可能提前用了第 8 集的戏，中间第 6 集又跨了一夜。按集号顺排，五个人都可能穿错衣服。</p>
+ <div class="sk-choice" id="wardrobe" aria-label="切换场次关系"><button data-fit="0">按集号排</button><button data-fit="1">确认是同一场</button><button data-fit="2">待核原镜</button></div>
+ <div class="costume" aria-label="造型衔接示意"><div>第 1 集<b id="lookfirst">?</b></div><div>第 2–5 集<b>A</b></div><div>第 6 集<b>A → B</b></div><div>第 8 集<b>B</b></div></div>
+ <div class="sk-verdict" id="fit-note" aria-live="polite"></div>
+ <div class="sk-actions"><a href="#breakdown" class="sk-main">试拆一场戏　→</a><button data-kit="p0">打开技能卡</button></div>
+ </div>
+</div>
+<div class="sk-panel" data-panel="acting" hidden>
+ <div class="sk-visual beat-board">
+ <div class="sk-eyebrow"><b>《假情深陷》　/　英文稿改编、主笔</b></div>
+ <div class="beat-still" role="img" aria-label="根据改稿重绘的三格分镜，反应、手部动作和水杯落地"><div></div></div>
+ <div class="beat-lines"><div>原情节　<del>故意弄响房门</del></div><div>改稿节选　<mark>手抖水杯掉落在地</mark></div></div>
+ <div class="sk-fine">真实改稿。画面为重绘，五色批注为本次导演读本演示。</div>
+ </div>
+ <div class="sk-case"><div class="sk-eyebrow"><b>戏点标注　/　选一个颜色</b></div><h3>把“她很慌”拆给演员看。</h3>
+ <p>一句解释都没说，她先露了什么破绽？我会把戏点分给眼睛、手和下一个听见声音的人。</p>
+ <div id="palette" class="sk-choice" aria-label="选择戏点"><button data-beat="0">潜台词</button><button data-beat="1">动作</button><button data-beat="2">爆点</button><button data-beat="3">选择</button><button data-beat="4">反应镜</button></div>
+ <div id="acting-note" aria-live="polite"></div>
+ <div class="sk-actions"><button data-save="acting" class="sk-main">导出五色批注　↓</button><a href="#edit">切换改稿 A / B</a><button data-kit="acting">技能卡</button></div>
+ </div>
+</div>
+<div class="sk-panel" data-panel="picks" hidden>
+ <div class="sk-visual picks-board">
+ <div class="sk-eyebrow"><b>选本复核　/　逐集钩子表</b><small>实录 · 匿名</small></div>
+ <div class="picknum"><b>10</b> 本　<span>／</span>　<b>65</b> 个集尾</div>
+ <div id="pickdots" aria-label="每个方块表示一条已记录的集尾钩子，按本次记录的集数分组"></div>
+ <div class="sk-fine">每行一本，每格一个有记录的集尾。按记录数排序，浅绿是该稿最后核到的一集。</div>
+ <div class="sk-quote"><b>一条真实复核意见 · 脱敏改写</b>危急时手机突然没信号，观众会觉得编剧在拦她求救。我的处理是提前给半秒钟没能发出去的消息，把原因埋在危险之前。</div>
+ </div>
+ <div class="sk-case"><div class="sk-eyebrow"><b>选本试题　/　原创片例《零点留声》</b></div><h3>录音已经放过了，还能用它卡结尾吗？</h3>
+ <p>开头观众已经听过搭档冒领署名的录音。现在首映礼断了声，只有童夏手里的母带能救场。你把这一集停在哪儿？</p>
+ <div class="sk-choice" id="hook-choice"><button data-hook="0">重播旧录音</button><button data-hook="1">推子停在两路之间</button></div>
+ <div id="hook-note" aria-live="polite"></div>
+ <div class="sk-actions"><button class="sk-main" data-kit="picks">带走选本方法　↗</button><button data-save="picks">导出逐集复核模板</button></div>
+ </div>
+</div>
+<div class="sk-panel" data-panel="breakdown" hidden>
+ <div class="sk-visual parse-board">
+ <div class="sk-eyebrow"><b>十分钟做资产　/　拆表环节</b><small>规则试跑</small></div>
+ <div class="sk-choice mode" aria-label="选择输入方式"><button data-parsemode="0">从分场提取</button><button data-parsemode="1">编辑明细行</button></div>
+ <div id="plain-input">
+ <label for="scene-text">粘贴剧本片段，用第 1 集、EP1 或 Capítulo 1 标明集号。</label>
+ <textarea id="scene-text" maxlength="6000" rows="5" spellcheck="false" autocomplete="off"></textarea>
+ <details class="lex" open><summary>识别词表 · 逗号分隔，等号连接别名</summary>
+ <div class="terms"><label>人物<input id="who" maxlength="220" value="童夏=Tong Xia, 林岸=Lin An"></label><label>场景<input id="where" maxlength="220" value="棚外, 电台"></label><label>道具<input id="what" maxlength="220" value="钥匙, 母带, 纸杯"></label></div></details>
+ </div>
+ <div id="grid-input" hidden>
+ <label for="script-input">可编辑分场，每行写「集号｜类别｜名称｜可见状态｜标记」</label>
+ <textarea id="script-input" rows="8" maxlength="10000" autocomplete="off" spellcheck="false" aria-describedby="parse-tips"></textarea>
+ <div id="parse-tips" class="sk-fine">类别填造型、场景或道具。标记可留空，或填交接、证据、待核。</div></div>
+ <div class="sk-actions"><button id="parse-action" class="sk-main">生成资产表　→</button><button id="parse-reset">恢复例子</button></div>
+ </div>
+ <div class="sk-case"><div class="sk-eyebrow"><b>《零点留声》　/　可替换示例</b></div><h3 id="parse-title">钥匙还回去了，母带跟谁走？</h3>
+ <div id="parse-result" aria-live="polite"></div>
+ <div class="sk-actions"><button class="sk-main" data-save="breakdown">导出明细 CSV　↓</button><button data-kit="breakdown">查看拆解技能</button></div>
+ <div class="sk-fine"><span id="parse-notice"></span> 本机按词表匹配，未调用生图服务。十分钟为流程目标，未计时。</div>
+ </div>
+</div>
+<div class="sk-panel" data-panel="casting" hidden>
+ <div class="sk-visual cast-board">
+ <div class="sk-eyebrow"><b>童夏　/　角色基准图</b><small>虚构人物 · AI 设定</small></div>
+ <button class="cast-pic" data-pic="assets/board.webp" data-title="《零点留声》原创角色设计，正侧背与场景参照" aria-label="放大角色与道具设定图"><img loading="lazy" src="assets/board.webp" alt="童夏的正面、侧面、背面，以及雨夜、母带和电台参考"><span>放大　＋</span></button>
+ <div class="sk-fine">角色始终用同一张定妆图。选取场次条件，生成下一场的变更单。</div>
+ </div>
+ <div class="sk-case"><div class="sk-eyebrow"><b>人物库　/　定脸与换装分开</b></div><h3>雨停以后，哪些地方不能跟着变？</h3>
+ <div class="sk-choice"><button data-look="0">棚外淋雨</button><button data-look="1">刚进电台</button><button data-look="2">次日清晨</button></div>
+ <label class="sk-check"><input type="checkbox" id="tie-change"> 候选图把短发改成了长发</label>
+ <div id="casting-note" aria-live="polite"></div>
+ <div class="sk-actions"><button class="sk-main" data-save="casting">导出变更单　↓</button><button data-kit="casting">定妆技能卡</button></div>
+ </div>
+</div>
+<div class="sk-panel" data-panel="review" hidden>
+ <div class="sk-visual review-board">
+ <div class="sk-eyebrow"><b id="clip-label">《零点留声》　/　动态分镜</b><small id="qc-clock">00:00.000</small></div>
+ <video id="qc-clip" controls preload="none" playsinline poster="assets/night.webp" src="assets/air.mp4" aria-label="审片素材"></video>
+ <div class="sk-actions"><button id="qc-replay" class="sk-main">▶　连看前后各 1 秒</button><button id="qc-pick">换本地视频</button><input id="qc-file" type="file" accept="video/*" hidden><button id="qc-reset">恢复样片</button></div>
+ <div class="sk-fine" id="qc-about">试看片段 10–12 秒。先看推子方向，再核对下一镜字幕。文件只在当前浏览器打开。</div>
+ </div>
+ <div class="sk-case"><div class="sk-eyebrow"><b>质检　/　可带走的返修单</b></div><h3>把“这里不对”说清楚。</h3>
+ <div class="sk-entry"><label>版本<input id="qc-ver" maxlength="32" value="样片 V1"></label><label>检查项<select id="qc-kind"><option>动作衔接</option><option>人物造型</option><option>字幕同步</option><option>声音与对白</option><option>画面异常</option><option>片尾</option></select></label></div>
+ <div class="sk-entry"><label>开始秒数<input type="number" step=".001" min="0" id="qc-in" value="10"><button data-stamp="in">取当前时间</button></label><label>结束秒数<input type="number" step=".001" min="0" id="qc-out" value="12"><button data-stamp="out">取当前时间</button></label></div>
+ <label>观察及验收要求<textarea id="qc-note" maxlength="360" rows="3">示例待核。右侧电台推子升起，下一镜字幕应为电台报幕。复审时连看前后各一秒。</textarea></label>
+ <div class="sk-actions"><button class="sk-main" id="qc-add">＋ 记入清单</button><button data-save="review" disabled>导出 CSV</button><button data-kit="review">质检技能卡</button></div>
+ <div id="qc-status" role="status"></div><div id="qc-log"></div>
+ </div>
+</div>
+</div>
+<noscript>开启 JavaScript 即可切换实作并导出文件。<a href="https://github.com/keyingQuan/hello-world/tree/main/skills">也可以直接阅读 9 份技能卡 ↗</a></noscript>
+</section>
+
 <section id="room"><div class="topline"><div><small>01　/　INTERACTIVE STUDIO</small><h2>闻笛的编剧室<span>.</span></h2></div><div class="tools"><button id="enlarge">⛶　全屏体验</button><a href="writer-room/index.html">独立打开 ↗</a></div></div>
 <div id="deskframe"><div class="bar"><i></i><b>LIVE</b><button data-view="scene" aria-pressed="true">分场选段</button><button data-view="pick">联动选材</button><button data-view="compare">对照改稿</button><button id="exit">收起 ×</button><small>演示数据 · 刷新复原</small></div>
 <iframe src="writer-room/index.html?live=1" title="闻笛的编剧室，交互演示" loading="eager"></iframe></div>
@@ -25,28 +142,29 @@
 </section>
 <section id="art"><div class="topline"><div><small>03　/　ASSET CONTINUITY　　 ES · 25 EP</small><h2>没有你，我彻夜无眠<span>.</span></h2></div><strong>主笔 · 内容组长</strong></div>
 <div class="assetgrid"><div id="paper"><div class="paperIn"><small>RENEWAL　 /　 AGREEMENT</small><div>续约合同</div><hr><hr><hr><hr><hr><em>SIGN　________________</em></div><b id="direction"></b></div>
-<div class="rows"><small>项目资产清单　/　脱敏摘取 2 条</small><h3>同一份合同，要备几个状态？</h3>
-<table><thead><tr><th>道具</th><th>状态</th><th>出场集数</th></tr></thead><tbody><tr><td>续约合同</td><td><button data-state="0">夫人递出未签态 ↗</button></td><td>01 / 08-09</td></tr><tr><td>续约合同</td><td><button data-state="1">女主推回态 ↗</button></td><td>08-09</td></tr></tbody></table><p id="assetnote" aria-live="polite"></p></div></div>
+<div class="rows"><small>西语资产清单　/　脱敏摘取 2 条</small><h3>同一份合同，要备几个状态？</h3>
+<table><thead><tr><th>道具</th><th>状态</th><th>出场集数</th></tr></thead><tbody><tr><td>续约合同</td><td><button data-state="0">夫人递出未签态 ↗</button></td><td>01 / 08</td></tr><tr><td>续约合同</td><td><button data-state="1">女主推回拒签 ↗</button></td><td>08</td></tr></tbody></table><p id="assetnote" aria-live="polite"></p><div class="sk-cross">第 9 集沿用会面场景。只有场景延续的依据，我不会替合同多记一次出镜。</div><a href="#p0">看另一部戏的逐集核对　↗</a></div></div>
 </section>
 
-<section id="lab"><small>04　/　WORKFLOW LAB</small><h2>从剧本到交付<span>.</span></h2>
+<section id="lab"><small>04　/　WORKFLOW LAB</small><h2>一场戏，六道工序<span>.</span></h2>
 <div class="flowTabs"><button data-flow="0">十分钟做资产</button><button data-flow="1">人物库</button><button data-flow="2">剧本改编</button><button data-flow="3">分镜 SOP</button><button data-flow="4">精剪 SOP</button><button data-flow="5">质检 SOP</button></div>
-<div class="flow"><button id="example" data-pic="assets/board.webp"><img src="assets/board.webp" alt="童夏三视图、雨夜肖像、母带与电台"><span>＋　查看大图</span></button><div id="steps" aria-live="polite"></div></div>
-<p class="fine">《零点留声》原创演示，AI 配图。十分钟是资产流程目标，未做计时测试。点击标签查看各步样例。</p></section><section id="studio"><small>05　 /　 DIRECTOR'S CUT</small><h2>零点留声 <span>／</span> 两路声音</h2>
+<div class="flow"><button id="example" data-pic="assets/board.webp"><img src="assets/board.webp" alt="童夏三视图、雨夜肖像、母带与电台"><span>＋　查看大图</span></button><div><div id="steps" aria-live="polite"></div><div class="sk-actions"><button class="sk-main" id="flow-kit">打开本步技能卡　↗</button><a id="flow-test" href="#breakdown">试拆资产　→</a></div></div></div>
+<p class="fine">《零点留声》原创演示，AI 配图。十分钟是资产流程目标，未做计时测试。每步都配有可复用的技能卡。</p></section><section id="studio"><small>05　 /　 DIRECTOR'S CUT</small><h2>零点留声 <span>／</span> 两路声音</h2>
 <p>首映礼断了声。删掉童夏署名的人求她救场。另一边，港口电台即将停播，十七位船员还在等她播出自己的名字。</p>
 <div class="studio"><div><div id="still" role="img" aria-label="原创分镜"></div><div class="shots" aria-label="选择镜头"><button>01 署名</button><button>02 母带</button><button>03 交换</button><button>04 选择</button></div></div>
 <div class="notes" aria-live="polite"><small id="code"></small><h3 id="line"></h3><p id="move"></p><strong>人物与资产</strong><p id="prop"></p><button id="jump">▶　从这镜开始</button></div></div>
 <div class="actions"><button id="play">▶　完整动态分镜</button><a class="cta" href="writer-room/index.html">打开编剧工作台 ↗</a><p>虚构片例，改稿保存在本机浏览器。可试用选材、分场与版本对照。</p></div>
 </section>
 <section id="desk"><article><em>EN　/　25 EP</em><h3>Second Chance With My Ruthless Don</h3><div><strong>内容组长</strong><p>团队项目。复核前五集留下的问题与第六集开场的衔接。</p></div></article><small>06　 /　 PRODUCTION NOTES</small><h2>从爆款拆解到交片</h2>
-<details open><summary>01　选题与爆款分析</summary><p>拆“迟来的后悔”时，我把开场分成三栏。谁拿走了什么，谁握有证据，观众在等谁开口？再找一部同题材、反应平淡的剧，逐镜比较第一次有效反击的位置。</p><p>拿《零点留声》试两种开场。A 从领奖开始，观众先感到不公。B 从无声的首映礼开始，观众先想知道谁能救场。我选 A，后面她拒绝救场时，观众记得这份委屈。</p><a href="works/content-quality.html">看内容判断标准 ↗</a></details>
+<details open><summary>01　选题与爆款分析</summary><p>拆“迟来的后悔”时，我把开场分成三栏。谁拿走了什么，谁握有证据，观众在等谁开口？再找一部同题材、反应平淡的剧，逐镜比较第一次有效反击的位置。</p><p>拿《零点留声》试两种开场。A 从领奖开始，观众先感到不公。B 从无声的首映礼开始，观众先想知道谁能救场。我选 A，后面她拒绝救场时，观众记得这份委屈。</p><a href="works/content-quality.html">看内容判断标准 ↗</a>　<button class="sk-text" data-kit="compare">拿一份拉片复盘卡　↗</button></details>
 <details><summary>02　导演、人物与资产制作</summary><p>先按镜头列出反复出现的角色、场景与道具。童夏的短发、深色外套和耳机固定，湿发只用于雨夜。人物板留正脸和转身视图，换景时对照发长、肩线和衣领。雨夜红伞与室内红灯承担两次视觉提示。</p><p>AI 先提取出场和状态变化。我删掉一次性背景物，挑选基准造型，再把母带的外观、持有者和交接镜号写进交付清单。</p><a href="storyboard-system/index.html">看分镜生产体系 ↗</a></details>
-<details><summary>03　成片质检与返修</summary><p>试着静音看样片的第 10 至 12 秒。左路是首映礼，右路是电台。若推子向左而下镜传来报幕声，就把镜号、时间码、预期方向和实拍差异一起退回。复审时连看前后两镜。</p><p>AI 初筛字幕、人物和镜头衔接，我复核剧情语境与返修结果。</p><a href="works/ai-qc-workflow.html">看 AI 质检工作流 ↗</a></details>
-<details><summary>04　内容运营与复盘</summary><p>把发行端反馈标回场次，区分理解门槛、字幕速度和渠道审核问题。若观众在报幕处没听懂，我会先试把名单特写提前，保持台词不变，再对比同一段的观看反馈。</p><p>我负责内容判断与协作。工作台中的素材测试页是空白演练工具，我没有经手广告投放。</p></details>
+<details><summary>03　成片质检与返修</summary><p>试着静音看样片的第 10 至 12 秒。左路是首映礼，右路是电台。若推子向左而下镜传来报幕声，就把镜号、时间码、预期方向和实拍差异一起退回。复审时连看前后两镜。</p><p>AI 初筛字幕、人物和镜头衔接，我复核剧情语境与返修结果。</p><a href="works/ai-qc-workflow.html">看 AI 质检工作流 ↗</a>　<a href="#review">自己标时间码　↗</a></details>
+<details><summary>04　内容运营与复盘</summary><p>把发行端反馈标回场次，区分理解门槛、字幕速度和渠道审核问题。若观众在报幕处没听懂，我会先试把名单特写提前，保持台词不变，再对比同一段的观看反馈。</p><p>我负责内容判断与协作。试剪只移动一个镜头，让第一次看的观众讲一遍童夏为什么这样选，再决定要不要保留。</p></details>
 </section>
 <section id="demos"><small>07　 /　 INTERACTIVE LAB</small><h2>互动实验</h2>
 <div class="actions"><a class="cta" href="hand-particles.html">手势粒子宇宙 ↗</a><a class="cta" href="spider-world/index.html">蜘蛛大世界 ↗</a></div>
 <p>粒子可直接拖动。开启摄像头手势识别需联网并允许相机访问。</p></section></main>
 <footer><a href="https://github.com/keyingQuan">GitHub / keyingQuan ↗</a><a href="hand-particles.html">手势粒子</a><a href="spider-world/index.html">蜘蛛大世界</a><a href="#">回到顶部 ↑</a></footer>
 <dialog aria-label="播放零点留声"><form method="dialog"><strong>零点留声　 /　 动态分镜</strong><button>关闭 ×</button></form><video controls playsinline preload="none" poster="assets/night.webp" src="assets/air.mp4"></video><details><summary>文字版</summary><p>搭档删掉童夏的署名，她带走母带。首映礼上，他承诺把她排第一。她说，今晚排在我前面的还有十七个人。她推起了港口电台的推子，第一位船员郑东的名字响起。</p></details></dialog>
-<dialog id="viewer"><form method="dialog"><strong></strong><button>关闭 ×</button></form><div id="media"></div><div class="browse"><button id="prev">← 上一张</button><button id="next">下一张 →</button></div></dialog><script src="assets/signal.js"></script></body></html>
+<dialog id="viewer"><form method="dialog"><strong></strong><button>关闭 ×</button></form><div id="media"></div><div class="browse"><button id="prev">← 上一张</button><button id="next">下一张 →</button></div></dialog><dialog id="skill-modal" aria-labelledby="card-title"><div class="kit-top"><button type="button" id="all-cards">← 全部技能</button><small>KQ　/　PUBLIC SKILLS</small><button type="button" id="close-card" aria-label="关闭技能卡">关闭　×</button></div><div class="kit-scroll"><h2 id="card-title">九张技能卡</h2><div id="card-body"></div></div><div class="kit-foot"><span id="card-hint" aria-live="polite"></span><button type="button" id="copy-card">复制文字</button><button type="button" class="sk-main" id="save-card">下载 SKILL.md　↓</button></div></dialog>
+<script src="assets/signal.js"></script><script src="assets/methods.js"></script><script src="assets/field.js"></script></body></html>

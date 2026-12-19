@@ -34,7 +34,7 @@ function motion(){if(wantsPlay&&!document.hidden&&!document.querySelector('dialo
 function mark(){playBtn.textContent=wantsPlay?'Ⅱ':'▶';playBtn.setAttribute('aria-label',wantsPlay?'暂停预告':'播放预告')}
 playBtn.onclick=()=>{wantsPlay=!wantsPlay;motion()};reduce.onchange=()=>{wantsPlay=!reduce.matches;motion()};
 document.addEventListener('visibilitychange',motion);new IntersectionObserver(motion).observe(lead);
-lead.ontimeupdate=()=>{const t=lead.currentTime;const [a,b]=t<7?['假情深陷',t>=3&&local?'第 1 集 · 主笔段落':'主笔改稿 · 分镜重绘']:t<10?['没有你，我彻夜无眠','西语主笔 · 内容组长']:t<14?local?['场景与造型','本机选材']:['零点留声','原创试写 · AI 设定']:['权可莹','海外短剧编剧 · AI 编导'];$('#current').textContent=a;$('#credit').textContent=b;$('.track').style.transform='scaleX('+t/16+')'};
+lead.ontimeupdate=()=>{const t=lead.currentTime;const [a,b]=t<7?['假情深陷',t>=3&&local?'第 1 集 · 主笔段落':'主笔改稿 · 分镜重绘']:t<10?['没有你，我彻夜无眠','西语主笔 · 内容组长']:t<14?local?['场景与造型','本机选材']:t<12?['26 集资产清单','两版实表 · 脱敏统计']:['零点留声','原创试写 · AI 设定']:['权可莹','海外短剧编剧 · AI 编导'];$('#current').textContent=a;$('#credit').textContent=b;$('.track').style.transform='scaleX('+t/16+')'};
 motion();
 const viewer=$('#viewer'),media=$('#media'),pictures=()=>all('[data-pic]').filter(x=>x.offsetWidth);let pic;
 function show(el){pic=el;$('#viewer strong').textContent=el.dataset.title;media.replaceChildren();const v=!!el.dataset.watch;$('.browse').hidden=v;const content=document.createElement(v?'video':'img');if(v){content.controls=true;content.playsInline=true;content.autoplay=true}else content.alt=el.dataset.title;content.src=el.dataset.watch||el.dataset.pic;media.append(content);if(!viewer.open)viewer.showModal();motion()}
@@ -53,7 +53,7 @@ control('cut',i=>{
  $('#reading').innerHTML=i?'<h3>让手先说出她的愤怒。</h3><p>我把故意弄响门改成手抖掉杯。她赶紧蹲下去捡。对方听到了响声，观众却看见了她为什么慌。</p><small>原稿动作节选</small><blockquote>“手抖水杯掉落在地”</blockquote><strong>接戏检查</strong><p>杯子是空的还是满的？她接下来说在找水。我的复审建议是提前给空杯一个特写。</p>':'<h3>她还有余力把秘密藏好。</h3><p>原情节里，她退回门边，故意碰响房门，替自己的出现找一个解释。</p><small>镜头安排 · 示意</small><blockquote>先让观众看清退步，再听门响。</blockquote><strong>接戏检查</strong><p>确认人物站位和门的开合方向。响声之后，她应当看起来像刚走到这里。</p>';
 });
 document.querySelector('[data-cut="1"]').click();
-control('state',i=>{$('#paper').classList.toggle('reverse',!!i);$('#direction').textContent=i?'←　推回':'递出　→';$('#assetnote').textContent=i?'第 8 至 9 集会用到两种状态。复审时，看文件朝向是否延续，手是否从正确的一侧接入。':'递出时合同还没有签字。先把签名栏拍清楚，后面她推回去，观众才知道她拒绝了什么。'});
+control('state',i=>{$('#paper').classList.toggle('reverse',!!i);$('#direction').textContent=i?'←　推回':'递出　→';$('#assetnote').textContent=i?'第 8 集，推回来的是同一张没签过的纸。核对推回方向和接手位置，不能在反打镜头里凭空多出签名。':'递出时合同还没有签字。先把签名栏拍清楚，后面她推回去，观众才知道她拒绝了什么。'});
 const flows=[
  ['资产拆解','雨夜。童夏归还钥匙，抱紧母带。','把“归还”拆成两个持有者，把“抱紧”标为下一场继续出现的道具。','童夏雨夜造型、钥匙、母带、录音棚外景。钥匙留给林岸，母带跟童夏走。'],
  ['人物连续性','童夏在雨夜离开录音棚，次日走到码头。','先定正面、侧面、背面，再对照刘海、发长、耳机与风衣领口。','雨夜与清晨共用角色基准。修改湿发和照明，保留服装轮廓。'],
