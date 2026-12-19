@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>查找作品 · 权可莹</title>
+<style>body{background:#080d13;color:#f3f7fc;font:16px/2 system-ui;margin:12vh auto;max-width:38em;padding:24px}a{display:block;color:#77ffe0;padding:10px 0}small{letter-spacing:.2em}</style>
+<small>KEYING QUAN　 /　 SHORT DRAMA</small>
+<h1>找不到这个地址</h1><p>可以从这里进入作品集，或直接打开演示。</p>
+<a href="/hello-world/index.html">短剧作品集 →</a>
+<a href="/hello-world/writer-room/index.html">编剧工作台 →</a>
+<a href="/hello-world/hand-particles.html">手势粒子宇宙 →</a>
+<a href="/hello-world/spider-world/index.html">蜘蛛大世界 →</a>
+<script>
+if(location.protocol==='file:'){
+ document.querySelectorAll('a').forEach(a=>a.href=a.getAttribute('href').slice(13));
+}else{
+ const root='/hello-world/';
+ let path=location.pathname.toLowerCase();
+ try{path=decodeURIComponent(path)}catch{}
+ if(path.startsWith(root)){
+  const key=path.slice(root.length).replace(/\/+$/,'');
+  const pages=['index.html','hand-particles.html','spider-world/index.html','writer-room/index.html','storyboard-system/index.html','works/ai-qc-workflow.html','works/content-quality.html','assets/air.mp4'];
+  const dest=key.startsWith('**（ai短剧')||key===''?'index.html':pages.find(name=>name===key||name===key+'/index.html');
+  if(dest&&location.pathname!==root+dest)location.replace(root+dest+location.search+location.hash);
+ }
+}
+</script></html>

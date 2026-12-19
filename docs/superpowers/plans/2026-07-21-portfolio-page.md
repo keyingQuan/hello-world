@@ -1,6 +1,5 @@
 # 作品集展示页 Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** 在 keyingQuan/hello-world 仓库新增影视感深色风作品集首页 + 2 个专业作品子页，发布到 GitHub Pages。
 
@@ -10,13 +9,11 @@
 
 ## Global Constraints
 
-- 工作目录：`/private/tmp/claude-501/-Users-apple-claude/6dd9a989-cdce-4946-98a1-1c32001d3967/scratchpad/hello-world`
 - 不修改已有文件：`hand-particles.html`、`spider-world/`、`assets/` 内既有文件
-- 页面署名：`权可莹`；邮箱：`quankeying540@gmail.com`；岗位定位文案：`AI短剧生产策略与平台运营`
-- 提交身份：`git -c user.name=keyingQuan -c user.email=keyingQuan@users.noreply.github.com commit ...`
+- 页面署名：`权可莹`；岗位定位文案：`AI短剧生产策略与平台运营`
 - 强调色：`#e8b664`（琥珀金）；背景 `#0f1115`；卡片 `#1a1d24`；正文 `#c9cdd6`；标题 `#f2f3f5`
 - 手机宽度（375px）不得出现横向滚动；表格外层包 `overflow-x:auto` 容器
-- 源文档：`/Users/apple/claude/作品集/案例一页-AI质检工作流.md`、`/Users/apple/claude/作品集/方法论一页-内容质量标准.md`
+- 源文档：`案例一页-AI质检工作流.md`、`方法论一页-内容质量标准.md`
 - 转换保真：不增删事实性内容，仅做排版；文内「脱敏」声明保留
 
 ---
@@ -110,7 +107,7 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);
     <h1>权可莹</h1>
     <div class="role">AI短剧生产策略与平台运营</div>
     <div class="contact">
-      <a href="mailto:quankeying540@gmail.com">quankeying540@gmail.com</a>
+      <a href="https://github.com/keyingQuan">GitHub</a>
       &nbsp;·&nbsp;
       <a href="https://github.com/keyingQuan" target="_blank" rel="noopener">github.com/keyingQuan</a>
     </div>
@@ -150,7 +147,7 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);
     </div>
   </section>
 
-  <footer>最近更新：2026-07-21 · <a href="mailto:quankeying540@gmail.com">quankeying540@gmail.com</a></footer>
+  <footer>最近更新：2026-07-21 · <a href="https://github.com/keyingQuan">GitHub</a></footer>
 </div>
 </body>
 </html>
@@ -158,7 +155,7 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);
 
 - [ ] **Step 3: 本地启动静态服务验证**
 
-Run: `cd <工作目录> && python3 -m http.server 8090`（后台）→ 浏览器打开 `http://localhost:8090/`
+Run: `python3 -m http.server 8090`（后台）→ 浏览器打开 `http://localhost:8090/`
 Expected: 深色首页渲染正常；4 张卡片可见；两张 demo 卡点击可达已有作品；375px 宽度无横向滚动
 
 - [ ] **Step 4: Commit**
@@ -203,7 +200,7 @@ git commit -m "feat: 作品集首页与共享样式"
 </html>
 ```
 
-转换映射（保真，不增删事实）：`# → h1`，`## → h2`，`> 引用行 → blockquote`，列表 → `ul/ol`，`**x**` → `<strong>`，表格 → `<div class="table-wrap"><table>…</table></div>`。源文件：`/Users/apple/claude/作品集/案例一页-AI质检工作流.md`（30 行，含"问题/方案/结果/我在其中的角色"四节与文末脱敏声明，全部保留）。
+转换映射（保真，不增删事实）：`# → h1`，`## → h2`，`> 引用行 → blockquote`，列表 → `ul/ol`，`**x**` → `<strong>`，表格 → `<div class="table-wrap"><table>…</table></div>`。源文件：`案例一页-AI质检工作流.md`（30 行，含"问题/方案/结果/我在其中的角色"四节与文末脱敏声明，全部保留）。
 
 - [ ] **Step 2: 浏览器验证**
 
@@ -230,7 +227,7 @@ git commit -m "feat: 作品页——AI质检工作流案例"
 
 - [ ] **Step 1: 转换源文档**
 
-`<title>短剧内容质量判断标准 | 权可莹</title>`；源文件：`/Users/apple/claude/作品集/方法论一页-内容质量标准.md`（28 行，三节：评分卡表格 / 节奏公式 / 避雷清单）。评分卡表格必须包 `table-wrap`（5 行 3 列，手机端横滚）。
+`<title>短剧内容质量判断标准 | 权可莹</title>`；源文件：`方法论一页-内容质量标准.md`（28 行，三节：评分卡表格 / 节奏公式 / 避雷清单）。评分卡表格必须包 `table-wrap`（5 行 3 列，手机端横滚）。
 
 - [ ] **Step 2: 浏览器验证**
 
@@ -284,7 +281,6 @@ Expected: 仅命中"脱敏声明"类合法文案；如命中其他内容，停�
 ```bash
 git push origin main
 ```
-（用户走代理，失败最多重试 3 次）
 
 - [ ] **Step 3: 线上验收（浏览器实测）**
 
@@ -295,4 +291,4 @@ Expected（对应 spec 验收标准）：
 3. 切 375px 宽度：无横向滚动，表格容器内横滚
 4. 两个作品页排版统一
 
-- [ ] **Step 4: 关闭本地服务，向用户交付线上链接**
+- [ ] **Step 4: 关闭本地服务，记录线上链接**

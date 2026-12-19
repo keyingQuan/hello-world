@@ -1,36 +1,22 @@
-# Keying's Lab 🎨
+# 权可莹　/　海外短剧编剧 · AI 编导
 
-**👉 作品集首页：https://keyingquan.github.io/hello-world/**（AI短剧生产策略与平台运营 · 专业作品 + 互动 Demo）
+[![实际操作录屏。点开闻笛的编剧室，切场、选材、对照改稿](assets/studio.gif)](https://keyingquan.github.io/hello-world/index.html#room)
 
-权可莹的个人作品集 —— 用 AI 协作开发的方式，把想法快速做成能玩的东西。
+**[看作品集](https://keyingquan.github.io/hello-world/index.html)　　[播放 16 秒预告](https://keyingquan.github.io/hello-world/assets/reel.mp4)　　[打开闻笛的编剧室](https://keyingquan.github.io/hello-world/writer-room/index.html)**
 
-> 我的主业是 AI 短剧内容策略（成片质检工作流 / 爆款拆解 / 内容 SOP），这里放的是我用 AI 编程工具（Claude 等）从 0 到 1 落地的交互作品。想法、产品定义、迭代验收是我的；代码是我指挥 AI 写的——这正是我理解的 AI 时代内容人的工作方式。
+### 一声响，谁先慌？
 
-## 专业作品
+[![按主笔改稿重绘的三镜分镜。不是项目原片](assets/cup.webp)](https://keyingquan.github.io/hello-world/index.html#edit)
 
-- [AI 短剧成片自动化质检工作流（脱敏版）](https://keyingquan.github.io/hello-world/works/ai-qc-workflow.html)
-- [短剧内容质量判断标准 · 方法论一页](https://keyingquan.github.io/hello-world/works/content-quality.html)
+我在《假情深陷》里把故意弄响房门改成手抖掉杯。[切换这两种写法](https://keyingquan.github.io/hello-world/index.html#edit)，看表演、景别与接戏检查如何变化。上图为本次重绘。
 
-## 在线体验（GitHub Pages）
+| 项目 | 个人职责 | 体验 |
+| --- | --- | --- |
+| 假情深陷 | 英文稿改编、主笔 | [动作与分镜](https://keyingquan.github.io/hello-world/index.html#edit) |
+| 没有你，我彻夜无眠 | 西语主笔、内容组长 | [两条脱敏资产记录](https://keyingquan.github.io/hello-world/index.html#art) |
+| Second Chance With My Ruthless Don | 内容组长 | [内容判断](https://keyingquan.github.io/hello-world/works/content-quality.html) |
+| 零点留声 | 原创试写、AI 分镜演示 | [制作流程](https://keyingquan.github.io/hello-world/index.html#lab)　[动态分镜](https://keyingquan.github.io/hello-world/assets/air.mp4) |
 
-### 🖐 手势粒子宇宙 · Hand Particle Universe
+[分镜生产体系](https://keyingquan.github.io/hello-world/storyboard-system/index.html)　/　[AI 成片质检](https://keyingquan.github.io/hello-world/works/ai-qc-workflow.html)　/　[手势粒子](https://keyingquan.github.io/hello-world/hand-particles.html)　/　[蜘蛛大世界](https://keyingquan.github.io/hello-world/spider-world/index.html)
 
-**[▶ 在线体验](https://keyingquan.github.io/hello-world/hand-particles.html)**（需允许摄像头权限，建议 Chrome / Edge）
-
-摄像头手势控制的 3D 粒子系统：爱心 / 花朵 / 土星 / 烟花 / 地球 / 千里江山 / 昙花 七种形态，手掌张合缩放、握拳聚拢、单指左右摇摆旋转、前后拉近拉远。粒子颜色、细腻度、亮度实时可调。
-
-- 技术要点：MediaPipe 手势识别 + WebGL 粒子渲染，纯前端单文件，无需安装
-
-### 🕷 蜘蛛大世界 · 解压打蛛小游戏
-
-**[▶ 在线体验](https://keyingquan.github.io/hello-world/spider-world/)**
-
-60 秒限时打地鼠玩法 + 办公室摸鱼宇宙观：男蜘蛛（大 Boss·老钱风）、女蜘蛛（抢功高手）、跟班蜘蛛、小三蜘蛛、AI 蜘蛛（从不检查 AI·80 分），小心别敲到摸鱼锦鲤。连击有倍率，支持小锤子 / 小标枪两种武器。
-
-![蜘蛛大世界](assets/spider-world.png)
-
-## 关于我
-
-- 现任网眼科技（WebEye）内容策略：海内外短剧合规 + 趋势洞察 + AI 成片质检工作流（多模态大模型 8 类目逐集审查，3 周从 0 到 1，token 成本 -87%）
-- 前字节跳动短剧内容运营：万级爆款剧本拆解
-- 联系：quankeying540@gmail.com
+工作台使用虚构片例。首页嵌入演示刷新后复原，独立版保存在当前浏览器。交互作品由我负责构思、需求和验收，使用 AI 辅助开发。

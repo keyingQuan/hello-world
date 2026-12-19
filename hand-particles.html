@@ -68,6 +68,9 @@
     #ui{width:190px;padding:10px}
     #camBox{width:128px;height:96px}
   }
+#camEnable{position:absolute;top:22%;left:8%;width:84%;padding:9px 3px;border:none;border-radius:8px;color:#041622;background:#78f3d2;font-size:13px;cursor:pointer;z-index:5}
+#scene{touch-action:none}
+@media(max-width:640px){#ui{width:155px;left:8px;top:8px}#camBox{right:8px;width:122px}#camBox .tag{left:3px}#ui h1{font-size:12px}}
 </style>
 </head>
 <body>
@@ -96,22 +99,22 @@
 <div id="camBox" class="glass">
   <video id="video" playsinline muted></video>
   <canvas id="handCanvas" width="320" height="240"></canvas>
-  <div class="tag" id="camTag">摄像头启动中…</div>
+  <button id="camEnable">开启摄像头</button><div class="tag" id="camTag">可选手势控制</div>
 </div>
 
 <div id="status" class="glass">初始化中…</div>
 <div id="err" class="glass"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils@0.3.1675466862/camera_utils.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils@0.3.1675466124/drawing_utils.js"></script>
+<script src="assets/three.min.js"></script>
+
+
+
 <script>
 (function(){
 'use strict';
 const errBox=document.getElementById('err');
 function fatal(msg){errBox.style.display='block';errBox.innerHTML=msg;}
-if(typeof THREE==='undefined'){fatal('⚠️ 无法加载 Three.js。<br>本页面需要联网加载渲染库，请检查网络后刷新。');return;}
+if(typeof THREE==='undefined'){fatal('⚠️ 无法加载 Three.js。<br>请解压完整网站目录，保留 assets 文件夹。');return;}
 
 /* ---------------- 基础常量 ---------------- */
 const N=16000;                                  // 粒子数量（细腻）
@@ -387,7 +390,7 @@ const HINT='🖐 张合缩放 · ✊ 聚拢 · ☝️ 单指左右摇摆旋转 /
 let lastSeen=0;
 
 function setStatus(html){statusEl.innerHTML=html;}
-setStatus('等待摄像头授权… '+HINT);
+setStatus('拖动旋转 · 滚轮缩放');
 
 function onResults(res){
   hctx.clearRect(0,0,handCanvas.width,handCanvas.height);
@@ -447,7 +450,18 @@ async function startHands(){
     setStatus('⚠️ 摄像头不可用（请允许权限或改用 Chrome 打开）· 可用鼠标拖拽/滚轮交互');
   }
 }
-startHands();
+const enable=document.getElementById('camEnable');
+enable.onclick=async()=>{
+ enable.disabled=true;enable.textContent='连接中…';
+ try{
+  await Promise.all(['https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js', 'https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils@0.3.1675466862/camera_utils.js', 'https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils@0.3.1675466124/drawing_utils.js'].map(url=>new Promise((ok,fail)=>{
+   const tag=document.createElement('script');tag.src=url;tag.onload=ok;tag.onerror=fail;document.head.append(tag);
+  })));
+  await startHands();
+  enable.hidden=!!video.srcObject;
+ }catch{camTag.textContent='手势需要联网';setStatus('手势组件加载失败 · 仍可拖动旋转')}
+ finally{enable.disabled=false;enable.textContent='重试手势'}
+};
 
 /* ---------------- 鼠标后备交互 ---------------- */
 let dragging=false,px=0,py=0;
